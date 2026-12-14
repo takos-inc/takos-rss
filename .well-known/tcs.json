@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "takos-rss",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "productivity",
+  "tags": ["productivity", "rss", "atom", "reader", "digest", "mcp"],
+  "suggestedName": "takos-rss",
+  "name": {
+    "ja": "Takos RSS",
+    "en": "Takos RSS"
+  },
+  "description": {
+    "ja": "RSS 2.0 / Atom 1.0 対応のセルフホスト型 Pure-Edge フィードリーダー。SQLite FTS5 全文検索・XSS 安全レンダリング・AI ダイジェスト MCP・オプトイン定期同期（既定アイドル課金ゼロ）を備えています。",
+    "en": "A pure-edge self-hosted RSS 2.0 and Atom 1.0 feed reader with SQLite FTS5 search, XSS-safe rendering, AI digest MCP tools, and opt-in background sync ($0 idle cost by default)."
+  },
+  "badge": {
+    "ja": "すぐ試せる",
+    "en": "Quick start"
+  },
+  "iconUrl": "public/icon.svg"
+}
